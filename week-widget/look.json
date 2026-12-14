@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "appointments of this week: day, time and title of each, next one first", "asked": "none", "theme": null, "manner": null, "build": "mail",
+ "ideas": [
+  {"name": "Week day strip", "body": "next layout: next appointment large, then rows grouped by day; a strip of 7 day keys on top", "move": "keys", "holds": "each day key lit by how many appointments it has, today marked", "own": false, "ground": "#F4F1EA, #E6E0D3, #2F6B4F; dark #1C211E, #2A312C, #8FD1AE", "rows": "day and time 15 soft, title 15 semibold", "fit": 5, "calm": false},
+  {"name": "Day tags", "body": "list layout: each row starts with a small day tag", "move": "tag", "holds": "tag shows weekday short and date, row shows time and title", "own": false, "ground": "#EEF3FA, #DCE6F3, #1F5FA8; dark #141A22, #222B37, #9CC2F0", "rows": "tag left, time and title right", "fit": 4, "calm": false},
+  {"name": "Time lane", "body": "next layout with a lane of the week, dots at each appointment", "move": "lane", "holds": "position on the lane is day of the week", "own": false, "ground": "#FBF3EC, #F0E2D4, #B4532A; dark #221A15, #33271F, #F0A984", "rows": "time then title", "fit": 3, "calm": false},
+  {"name": "Plain agenda", "body": "list layout, type alone with day headings", "move": "split", "holds": "day headings split the rows", "own": false, "ground": "#F5F5F2, #E8E8E3, #3B4A6B; dark #18191C, #26272B, #AEBBDA", "rows": "time 15 soft, title 15 semibold", "fit": 4, "calm": true}
+ ]}
