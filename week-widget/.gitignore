@@ -1,0 +1,6 @@
+# Checker output and sample data: holds private calendar content, never commit
+*
+!.gitignore
+!widget.js
+!widget.json
+!look.json

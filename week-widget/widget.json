@@ -1,0 +1,5 @@
+{"harness": "2.0", "platform": "android", "name": "Mijn week", "prompt": "kan je een widget maken voor mijn tablet met de afspraken die ik deze week heb",
+ "look": {"level": 3, "style": "Day tags", "move": "tag", "idea": "Welke afspraken deze week nog komen, en wanneer", "hero": "Het aantal afspraken dat nog komt, als kopregel", "archetype": "color-coded list", "palette": "aqua K: lichte aqua grond, donkere accent-tag voor de eerstvolgende", "type": "default, 17 SemiBold kop, 15 titels en tijden, 13 dag-tags"},
+ "hosts": ["www.google.com"],
+ "connector": {"name": "Google Calendar", "tools": ["list_events"]},
+ "updates": [{"kind": "poll", "origin": "inferred", "minutes": 30}, {"kind": "clock", "origin": "inferred", "every": 60}]}
